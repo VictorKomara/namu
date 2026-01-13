@@ -146,10 +146,7 @@
 }
 
 %h6 {
-  @extend %playfair-display;
-
-  font-size: 14px;
-  line-height: 125%;
+  @include h6-styles;
 }
 
 %button-base {

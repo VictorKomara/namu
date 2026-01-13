@@ -122,17 +122,41 @@
     }
   }
 
+  &__img-wrapper {
+    display: block;
+    width: 100%;
+    // overflow: hidden; // Щоб картинка не вилазила за межі при збільшенні
+  }
+
   &__img {
+    display: block;
     width: 100%;
     height: 356px;
     object-fit: cover;
+    transition: transform 0.5s ease;
 
-    @include hover(transform, scale(1.03));
+    &:hover {
+      transform: scale(1.03);
+    }
 
     @include on-tablet {
-      @include hover(transform, scale(1.07));
+      &:hover {
+        transform: scale(1.07);
+      }
     }
   }
+
+  // &__img {
+  //   width: 100%;
+  //   height: 356px;
+  //   object-fit: cover;
+
+  //   @include hover(transform, scale(1.03));
+
+  //   @include on-tablet {
+  //     @include hover(transform, scale(1.07));
+  //   }
+  // }
 
   &__date {
     @extend %main-text;

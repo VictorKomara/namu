@@ -1,3 +1,5 @@
+@import '../utils';
+
 .header {
   background: $c-background;
   color: $c-white;
@@ -86,6 +88,8 @@
       margin-bottom: 50px;
 
       &__date {
+        @include h6-styles;
+
         position: absolute;
         left: 0;
       }
@@ -108,6 +112,7 @@
 
   &__img__wrapper {
     @include on-desktop {
+      display: block;
       position: absolute;
       bottom: 0;
       right: 0;

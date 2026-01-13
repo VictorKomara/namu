@@ -73,6 +73,15 @@
   }
 }
 
+@mixin h6-styles {
+  font-family: 'Playfair Display', serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  margin: 0;
+  font-size: 14px;
+  line-height: 125%;
+}
+
 .button__arrow__right__img {
   width: 20px;
 }

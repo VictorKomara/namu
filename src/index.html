@@ -1,31 +1,20 @@
 <!-- #region head -->
 <!doctype html>
-<html
-  class="page"
-  lang="en"
->
+<html class="page" lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0"
-    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="NAMU — головний художній музей України. Відкрийте для себе українське мистецтво ХІХ - ХХ ст., актуальні виставки та унікальні культурні події в Києві." />
     <title>NAMU</title>
 
-    <link
-      rel="icon"
-      type="image/png"
-      href="./images/favicon.png"
-    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
     <link
-      rel="preconnect"
-      href="https://fonts.googleapis.com"
-    />
-
-    <link
-      rel="preconnect"
-      href="https://fonts.gstatic.com"
+      rel="preload"
+      as="image"
+      href="./images/header/img_01.webp"
+      fetchpriority="high"
     />
 
     <link
@@ -34,41 +23,40 @@
     />
 
     <link
-      rel="stylesheet"
-      href="./styles/main.scss"
+      rel="icon"
+      type="image/png"
+      href="./images/favicon.webp"
     />
+
+
+    <link rel="stylesheet" href="./styles/main.scss" />
+
 
     <script
       src="scripts/main.js"
       type="module"
-      defer
-    ></script>
+      defer>
+    </script>
   </head>
   <!-- #endregion -->
 
   <body class="page__body">
-    <aside
-      class="menu page__menu"
-      id="menu"
-    >
+    <aside class="menu page__menu" id="menu">
       <div class="menu__wrapper">
         <div class="container">
           <div class="top-bar">
-            <a
-              class="top-bar__logo-link"
-              href="#"
-            >
+            <a class="top-bar__logo-link" href="#">
               <img
                 class="top-bar__logo"
-                src="/src/images/icons/NAMU.svg"
+                src="./images/icons/NAMU.svg"
                 alt="NAMU logo"
               />
             </a>
 
             <div class="top-bar__right">
-              <a
-                class="icon icon--close"
+              <a class="icon icon--close"
                 href="#"
+                aria-label="Закрити меню"
               ></a>
 
               <div class="custom-select custom-select--menu">
@@ -91,26 +79,17 @@
             <div class="menu__contacts__wrapper">
               <div class="menu__contacts">
                 <div class="menu__schedule">
-                  <p
-                    class="menu__schedule__label"
-                    data-key="menuScheduleLabel"
-                  >
+                  <p class="menu__schedule__label" data-key="menuScheduleLabel">
                     Розклад сьогодні:
                   </p>
 
-                  <p
-                    class="menu__schedule__date"
-                    data-key="menuScheduleDate"
-                  >
+                  <p class="menu__schedule__date" data-key="menuScheduleDate">
                     12:00 - 19:00
                   </p>
                 </div>
 
                 <div class="menu__address">
-                  <p
-                    class="menu__address__label"
-                    data-key="menuAddressLabel"
-                  >
+                  <p class="menu__address__label" data-key="menuAddressLabel">
                     Адреса:
                   </p>
 
@@ -147,11 +126,7 @@
                   </a>
                 </li>
                 <li class="menu__nav__item">
-                  <a
-                    href="#news"
-                    class="menu__nav__link"
-                    data-key="newsTitle"
-                  >
+                  <a href="#news" class="menu__nav__link" data-key="newsTitle">
                     Новини
                   </a>
                 </li>
@@ -160,11 +135,8 @@
 
             <hr class="menu__line" />
 
-            <a
-              class="menu__button"
-              href="#"
-              data-key="btnBuyTicket"
-            >
+            <a class="menu__button" href="#"
+              data-key="btnBuyTicket">
               Купити квиток
             </a>
           </div>
@@ -172,35 +144,34 @@
           <div class="menu__img__wrapper">
             <img
               class="menu__img"
-              src="./images/menu/img_menu.png"
+              src="./images/menu/img_menu.webp"
               alt="image boy"
+              loading="lazy"
             />
           </div>
         </div>
       </div>
     </aside>
 
-    <div class="page-wrapper">
+    <main class="page-wrapper">
       <!-- #region header -->
       <header class="header">
         <div class="container">
           <div class="top-bar">
-            <a
-              class="top-bar__logo-link"
-              href="#"
-            >
+            <a class="top-bar__logo-link" href="#">
               <img
                 class="top-bar__logo"
-                src="/src/images/icons/NAMU.svg"
+                src="./images/icons/NAMU.svg"
                 alt="NAMU logo"
+                loading="lazy"
               />
             </a>
 
             <div class="top-bar__right">
-              <a
-                class="icon icon--menu"
+              <a class="icon icon--menu"
                 href="#menu"
-              ></a>
+                aria-label="Відкрити меню">
+              </a>
 
               <div class="custom-select custom-select__header--mobile">
                 <div class="selected-option">
@@ -219,29 +190,19 @@
           </div>
 
           <div class="header__content">
-            <p
-              class="header__date"
-              data-key="headerDate"
-            >
+            <p class="header__date" data-key="headerDate">
               10 серпня - 10 листопада
             </p>
 
-            <h1
-              class="header__title"
-              data-key="headerTitle"
-            >
+            <h1 class="header__title" data-key="headerTitle">
               Мистецтво ХІХ - ХХ ст.
             </h1>
 
-            <p
-              class="header__descriptions"
-              data-key="headerDescriptions"
-            >
+            <p class="header__descriptions" data-key="headerDescriptions">
               Внесок українських митців у світову культуру 19-20ст
             </p>
 
-            <a
-              class="header__button"
+            <a class="header__button"
               data-key="btnBuyTicket"
               href="#"
             >
@@ -249,7 +210,7 @@
             </a>
 
             <div class="header__label-events">
-              <h6 class="header__label-events__date">10.08 - 10.10</h6>
+              <p class="header__label-events__date">10.08 - 10.10</p>
               <div class="header__label-events__line-container">
                 <div class="header__label-events__line"></div>
               </div>
@@ -261,48 +222,52 @@
           </div>
         </div>
 
-        <div class="header__img__wrapper">
+        <picture class="header__img__wrapper">
+          <source
+            srcset="./images/header/img_01_mobile.webp"
+            media="(max-width: 767px)"
+          >
           <img
+            src="./images/header/img_01.webp"
             class="header__img"
-            src="./images/header/img_01.png"
-            alt="image girl"
-          />
-        </div>
+            alt="Портрет NAMU"
+            fetchpriority="high"
+          >
+        </picture>
       </header>
       <!-- #endregion -->
 
       <!-- #region events -->
       <div class="container">
         <div class="events__wrapper">
-          <div
-            class="events__current"
-            id="eventsCurrent"
-          >
-            <h3
-              class="events__current__title"
-              data-key="eventsCurrentTitle"
-            >
+          <div class="events__current" id="eventsCurrent">
+            <h3 class="events__current__title" data-key="eventsCurrentTitle">
               Актуальні виставки
             </h3>
 
-            <a
-              class="events__current__button"
-              href="#"
-            >
+            <a class="events__current__button" href="#">
               <span data-key="eventsCurrentButton">Архів виставок</span>
               <img
                 class="button__arrow__right__img"
-                src="/src/images/icons/arrow.svg"
+                src="./images/icons/arrow.svg"
                 alt="icon arrow right"
+                loading="lazy"
               />
             </a>
 
             <div class="exhibition__bloc exhibition__bloc--1">
-              <img
-                class="exhibition__img"
-                src="/src/images/exhibitions/angel.png"
-                alt="фотографія ангела"
-              />
+              <picture class="exhibition__img-wrapper">
+                <source
+                  srcset="./images/exhibitions/angel_mobile.webp"
+                  media="(max-width: 767px)"
+                >
+                <img
+                  class="exhibition__img"
+                  src="./images/exhibitions/angel.webp"
+                  alt="фотографія ангела"
+                  loading="lazy"
+                />
+              </picture>
 
               <p class="exhibition__date">11.07 - 22.09</p>
 
@@ -321,26 +286,26 @@
                 культури і водночас наймасштабніший...
               </p>
 
-              <a
-                class="exhibition__button"
-                data-key="btnBuyTicket"
-                href="#"
-              >
+              <a class="exhibition__button" data-key="btnBuyTicket" href="#">
                 Купити квиток
               </a>
             </div>
 
             <div class="exhibition__bloc exhibition__bloc--2">
-              <img
-                class="exhibition__img"
-                src="/src/images/exhibitions/paint-men.png"
-                alt="фотографія картини чоловіка"
-              />
+              <picture class="exhibition__img-wrapper">
+                <source
+                  srcset="./images/exhibitions/paint-men_mobile.webp"
+                  media="(max-width: 767px)"
+                >
+                <img
+                  class="exhibition__img"
+                  src="./images/exhibitions/paint-men.webp"
+                  alt="фотографія картини чоловіка"
+                  loading="lazy"
+                />
+              </picture>
 
-              <p
-                class="exhibition__date"
-                data-key="exhibitionDate"
-              >
+              <p class="exhibition__date" data-key="exhibitionDate">
                 Діє постійно
               </p>
 
@@ -359,58 +324,41 @@
                 Кричевського та інших митців.
               </p>
 
-              <a
-                class="exhibition__button"
-                data-key="btnBuyTicket"
-                href="#"
-              >
+              <a class="exhibition__button" data-key="btnBuyTicket" href="#">
                 Купити квиток
               </a>
             </div>
           </div>
 
-          <div
-            class="events__upcoming"
-            id="eventsUpcoming"
-          >
-            <h3
-              class="events__upcoming__title"
-              data-key="eventsUpcomingTitle"
-            >
+          <div class="events__upcoming" id="eventsUpcoming">
+            <h3 class="events__upcoming__title" data-key="eventsUpcomingTitle">
               Найближчі події
             </h3>
 
-            <a
-              class="events__upcoming__button"
-              href="#"
-            >
+            <a class="events__upcoming__button" href="#">
               <span data-key="eventsUpcomingButton">Календар подій</span>
               <img
                 class="button__arrow__right__img"
-                src="/src/images/icons/arrow.svg"
+                src="./images/icons/arrow.svg"
                 alt="icon arrow right"
+                loading="lazy"
               />
             </a>
 
             <div class="event__bloc">
               <img
                 class="event__img"
-                src="/src/images/event/men.png"
+                src="./images/event/men.webp"
                 alt="фотографія чоловіка"
+                loading="lazy"
               />
 
               <div class="event__info">
-                <p
-                  class="event__info__date"
-                  data-key="eventInfoDateBloc1"
-                >
+                <p class="event__info__date" data-key="eventInfoDateBloc1">
                   14.08 о 13:00
                 </p>
 
-                <h4
-                  class="event__info__title"
-                  data-key="eventInfoTitleBloc1"
-                >
+                <h4 class="event__info__title" data-key="eventInfoTitleBloc1">
                   Кураторські екскурсії від Павла Гудімова
                 </h4>
 
@@ -422,11 +370,7 @@
                   момент вашої присутності – розгортатиметься...
                 </p>
 
-                <a
-                  class="event__info__button"
-                  data-key="btnRegister"
-                  href="#"
-                >
+                <a class="event__info__button" data-key="btnRegister" href="#">
                   Зареєструватись
                 </a>
               </div>
@@ -435,22 +379,17 @@
             <div class="event__bloc">
               <img
                 class="event__img"
-                src="/src/images/event/woomen.png"
+                src="./images/event/woomen_mobile.webp"
                 alt="фотографія жінки"
+                loading="lazy"
               />
 
               <div class="event__info">
-                <p
-                  class="event__info__date"
-                  data-key="eventInfoDateBloc2"
-                >
+                <p class="event__info__date" data-key="eventInfoDateBloc2">
                   16.08 о 13:00
                 </p>
 
-                <h4
-                  class="event__info__title"
-                  data-key="eventInfoTitleBloc2"
-                >
+                <h4 class="event__info__title" data-key="eventInfoTitleBloc2">
                   Майстер-клас “Подорож до Австралії”
                 </h4>
 
@@ -462,11 +401,7 @@
                   кругосвітньої подорожі - Австралія.
                 </p>
 
-                <a
-                  class="event__info__button"
-                  data-key="btnRegister"
-                  href="#"
-                >
+                <a class="event__info__button" data-key="btnRegister" href="#">
                   Зареєструватись
                 </a>
               </div>
@@ -480,16 +415,14 @@
       <div class="registration">
         <img
           class="registration__img"
-          src="/src/images/registration.png"
+          src="./images/registration.webp"
           alt="картина жінки"
+          loading="lazy"
         />
 
         <div class="container">
           <div class="registration__wrapper">
-            <h2
-              class="registration__title"
-              data-key="registrationTitle"
-            >
+            <h2 class="registration__title" data-key="registrationTitle">
               Сплануйте
               <br />
               візит до музею
@@ -504,11 +437,7 @@
               насолоджуватись мистецтвом
             </p>
 
-            <a
-              class="registration__button"
-              data-key="btnRegistration"
-              href="#"
-            >
+            <a class="registration__button" data-key="btnRegistration" href="#">
               Почати
             </a>
           </div>
@@ -518,54 +447,36 @@
 
       <!-- #region news -->
       <div class="container">
-        <section
-          class="news"
-          id="news"
-        >
-          <h3
-            class="news__title"
-            data-key="newsTitle"
-          >
-            Новини
-          </h3>
+        <section class="news" id="news">
+          <h3 class="news__title" data-key="newsTitle">Новини</h3>
 
-          <a
-            class="news__button"
-            href="#"
-          >
+          <a class="news__button" href="#">
             <span data-key="newsButton">Усі новини</span>
             <img
               class="button__arrow__right__img"
-              src="/src/images/icons/arrow.svg"
+              src="./images/icons/arrow.svg"
               alt="icon arrow right"
+              loading="lazy"
             />
           </a>
 
           <div class="news__bloc news__bloc--1">
             <img
               class="news__bloc__img"
-              src="/src/images/news/news-vinner.png"
+              src="./images/news/news-vinner.webp"
               alt="зображення трьох картин"
+              loading="lazy"
             />
 
-            <p
-              class="news__bloc__date"
-              data-key="newsBlocDate"
-            >
+            <p class="news__bloc__date" data-key="newsBlocDate">
               9 серпня 2019
             </p>
 
-            <h5
-              class="news__bloc__title"
-              data-key="newsBlocTitle1"
-            >
+            <h4 class="news__bloc__title" data-key="newsBlocTitle1">
               Оголошення переможця
-            </h5>
+            </h4>
 
-            <p
-              class="news__bloc__description"
-              data-key="newsBlocDescription1"
-            >
+            <p class="news__bloc__description" data-key="newsBlocDescription1">
               Друзі, сьогодні п'ятниця! А це означає, що час оголосити переможця
               розіграшу...
             </p>
@@ -574,28 +485,20 @@
           <div class="news__bloc news__bloc--2">
             <img
               class="news__bloc__img"
-              src="/src/images/news/news-cat.png"
+              src="./images/news/news-cat.webp"
               alt="картина кота і миші"
+              loading="lazy"
             />
 
-            <p
-              class="news__bloc__date"
-              data-key="newsBlocDate"
-            >
+            <p class="news__bloc__date" data-key="newsBlocDate">
               9 серпня 2019
             </p>
 
-            <h5
-              class="news__bloc__title"
-              data-key="newsBlocTitle2"
-            >
+            <h4 class="news__bloc__title" data-key="newsBlocTitle2">
               Міжнародний день котів
-            </h5>
+            </h4>
 
-            <p
-              class="news__bloc__description"
-              data-key="newsBlocDescription2"
-            >
+            <p class="news__bloc__description" data-key="newsBlocDescription2">
               Музей з левами не може просто так взяти і пропустити Міжнародний
               день котів!
             </p>
@@ -603,19 +506,13 @@
         </section>
       </div>
       <!-- #endregion -->
-    </div>
+    </main>
 
     <!-- #region subscription -->
     <div class="container">
       <div class="subscription-wrapper">
-        <form
-          class="subscription"
-          action="#"
-        >
-          <h3
-            class="subscription__title"
-            data-key="subscriptionTitle"
-          >
+        <form class="subscription" action="#">
+          <h3 class="subscription__title" data-key="subscriptionTitle">
             Підпишіться на дайджест
           </h3>
 
@@ -628,16 +525,14 @@
           </p>
 
           <input
+            name="email"
             class="subscription__input"
             placeholder="e-mail"
             type="email"
             required
           />
 
-          <button
-            class="subscription__button"
-            href="#"
-          >
+          <button class="subscription__button" type="submit">
             <span data-key="subscriptionButton">Підписатись</span>
           </button>
         </form>
@@ -649,16 +544,10 @@
     <footer class="footer">
       <div class="container">
         <div class="footer-wrapper">
-          <div
-            class="footer__contacts"
-            id="contacts"
-          >
-            <h5
-              class="footer__contacts__title"
-              data-key="footerContactsTitle"
-            >
+          <div class="footer__contacts" id="contacts">
+            <h4 class="footer__contacts__title" data-key="footerContactsTitle">
               Контакти:
-            </h5>
+            </h4>
 
             <div class="footer__contacts__descriptions">
               <a
@@ -680,10 +569,7 @@
                 тел. 278-13-57, 278-74-54
               </a>
 
-              <a
-                class="footer__contacts-link"
-                href="mailto:info@namu.kiev.ua"
-              >
+              <a class="footer__contacts-link" href="mailto:info@namu.kiev.ua">
                 info@namu.kiev.ua
               </a>
             </div>
@@ -696,8 +582,9 @@
               >
                 <img
                   class="footer__contacts__icons__img"
-                  src="/src/images/icons/facebook.svg"
+                  src="./images/icons/facebook.svg"
                   alt="icon facebook"
+                  loading="lazy"
                 />
               </a>
 
@@ -708,8 +595,9 @@
               >
                 <img
                   class="footer__contacts__icons__img"
-                  src="/src/images/icons/twitter.svg"
+                  src="./images/icons/twitter.svg"
                   alt="icon twitter"
+                  loading="lazy"
                 />
               </a>
 
@@ -720,8 +608,9 @@
               >
                 <img
                   class="footer__contacts__icons__img"
-                  src="/src/images/icons/telegram.svg"
+                  src="./images/icons/telegram.svg"
                   alt="icon telegram"
+                  loading="lazy"
                 />
               </a>
 
@@ -732,20 +621,18 @@
               >
                 <img
                   class="footer__contacts__icons__img"
-                  src="/src/images/icons/instagram.svg"
+                  src="./images/icons/instagram.svg"
                   alt="icon instagram"
+                  loading="lazy"
                 />
               </a>
             </div>
           </div>
 
           <div class="footer__schedule">
-            <h5
-              class="footer__schedule__title"
-              data-key="footerScheduleTitle"
-            >
+            <h4 class="footer__schedule__title" data-key="footerScheduleTitle">
               Розклад роботи
-            </h5>
+            </h4>
 
             <p
               class="footer__schedule__description"
@@ -770,11 +657,8 @@
           <nav class="footer__nav">
             <ul class="footer__nav__list">
               <li class="footer__nav__item">
-                <a
-                  href="#"
-                  class="footer__nav__link"
-                >
-                  <h5 data-key="footerNavHome">Головна</h5>
+                <a href="#" class="footer__nav__link">
+                  <span data-key="footerNavHome">Головна</span>
                 </a>
               </li>
             </ul>
@@ -820,14 +704,12 @@
 
             <p class="footer__copyright__privacy">Privacy — Terms</p>
 
-            <a
-              class="footer__copyright__arrow"
-              href="#"
-            >
+            <a class="footer__copyright__arrow" href="#">
               <img
                 class="footer__copyright__arrow-img"
-                src="/src/images/icons/scroll-up.svg"
+                src="./images/icons/scroll-up.svg"
                 alt="icon arrow up"
+                loading="lazy"
               />
             </a>
           </div>
